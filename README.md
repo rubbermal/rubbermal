@@ -1,7 +1,7 @@
+<h3 align="center">
+${\color{#ffb907}\textsf{spam follow acc}}$ </h3>
+
 <p align="center">
-<img width="150px" alt="tsutsuji-ghost-6" src="https://github.com/user-attachments/assets/7232b51b-9134-4c47-8ab5-1ab7154eba9f" /> <img width="150px" alt="sumire-ghost-6" src="https://github.com/user-attachments/assets/343227b0-a38a-4abf-9146-ec974cc78b94" />
-
-
-<h3 align="center"> ${{\color{#a4a29c}{\textsf{spamㅤfollowㅤacc}}}}$</h3>
+<img src="Rubbermalwaking-ezgif.com-webp-to-gif-converter.gif" width="350px">
 
 <p align="center"> <sub>!!ㅤblock if unwantedㅤ!!</sub>
